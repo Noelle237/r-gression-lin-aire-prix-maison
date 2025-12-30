@@ -1,12 +1,12 @@
-## Prédiction des prix des maisons par régression linéaire
-# Description du projet
+# Prédiction des prix des maisons par régression linéaire
+## Description du projet
 
 Ce projet a pour objectif de prédire le prix des maisons à partir de leurs caractéristiques à l'aide de modèles de régression linéaire en Python.
 Il s'inscrit dans une démarche de data Analysis et Data Science , englobant toutes les étapes classiques : exploration des données, modélisation, évaluation et interprétation des résultats.
 
 Le jeu de données utilisé est inspiré du Boston Housing Dataset , souvent employé pour l'apprentissage de la régression.
 
-# Objectifs
+## Objectifs
 
 Comprendre les facteurs influençant le prix des maisons
 
@@ -18,7 +18,7 @@ Interpréter les coefficients pour identifier les variables les plus importantes
 
 Analyser les résidus afin de vérifier la qualité du modèle
 
-# Contenu du notebook
+## Contenu du notebook
 
 Le cahier est structuré selon les étapes suivantes :
 
@@ -28,7 +28,7 @@ Utilisation des bibliothèques principales pour l'analyse de données, la visual
 Chargement de la base de données
 Lecture du jeu de données contenant différentes variables explicatives liées aux logements et à leur environnement.
 
-# Description des variables
+## Description des variables
 Présentation des principales variables, par exemple :
 
 CRIM : taux de criminalité par habitant
@@ -43,7 +43,7 @@ RM : nombre moyen de pièces par logement
 
 etc.
 
-# Analyse exploratoire des données (EDA)
+## Analyse exploratoire des données (EDA)
 
 Statistiques descriptives
 
@@ -80,7 +80,7 @@ Vérification des hypothèses du modèle et détection d'éventuels problèmes (
 Interprétation des résultats
 Analyse des coefficients afin d'identifier les variables ayant le plus d'impact sur le prix des maisons.
 
-# Technologies utilisées
+## Technologies utilisées
 
 Python
 
@@ -94,7 +94,7 @@ Seaborn
 
 Scikit-learn
 
-# Compétences mobilisées
+## Compétences mobilisées
 
 Analyse exploratoire de données
 
@@ -108,7 +108,7 @@ Interprétation statistique
 
 Visualisation des données
 
-# Utilisation
+## Utilisation
 
 Cloner le dépôt GitHub
 
